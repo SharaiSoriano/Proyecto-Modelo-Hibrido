@@ -8,6 +8,7 @@ from scipy.stats import pearsonr
 import warnings
 warnings.filterwarnings("ignore")
 
+
 #cargar datos
 df = pd.read_csv("insurance.csv")
 df['smoker_num'] = df['smoker'].map({'yes': 1, 'no': 0})
